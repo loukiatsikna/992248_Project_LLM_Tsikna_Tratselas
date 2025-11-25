@@ -1,0 +1,271 @@
+{
+  "name": "Granting of the annual housing allowance to students of Higher Education Institutions",
+  "questions": [
+    {
+      "id": "q1",
+      "text": "Do you have TAXISnet credentials?",
+      "possible_answers": [
+        {
+          "id": "a1",
+          "text": "Yes",
+          "next_step": "q2"
+        },
+        {
+          "id": "a2",
+          "text": "No",
+          "next_step": "end_rejection_c6"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Have you successfully passed at least half of the courses of the previous academic year?",
+      "possible_answers": [
+        {
+          "id": "a3",
+          "text": "Yes",
+          "next_step": "q3"
+        },
+        {
+          "id": "a4",
+          "text": "No",
+          "next_step": "end_rejection_c5"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Was your family’s annual income for the previous year below €30,000? (Note: This threshold is increased by €3,000 for each dependent child beyond the first.)",
+      "possible_answers": [
+        {
+          "id": "a5",
+          "text": "Yes, it is within the limits.",
+          "next_step": "q4"
+        },
+        {
+          "id": "a6",
+          "text": "No, it exceeds the limits.",
+          "next_step": "end_rejection_c2"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Does the student reside in rented accommodation in a city different from their main residence? (The lease must be valid for at least six months.)",
+      "possible_answers": [
+        {
+          "id": "a7",
+          "text": "Yes",
+          "next_step": "q5"
+        },
+        {
+          "id": "a8",
+          "text": "No",
+          "next_step": "end_rejection_c3"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "In the student’s rented dwelling or in your / the parents’ main residence, does neither you nor the parents have full ownership or usufruct?",
+      "possible_answers": [
+        {
+          "id": "a9",
+          "text": "Yes, no one has ownership/usufruct of the relevant residences.",
+          "next_step": "q6"
+        },
+        {
+          "id": "a10",
+          "text": "No, someone has ownership/usufruct of the relevant residences.",
+          "next_step": "end_rejection_c3"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "Does the total cumulative area of the residences (owner-occupied or rented out) that are owned or under usufruct by the student’s parents or the student exceed 200 sq.m.? (Residences in municipalities/communities with a population under 3,000 inhabitants are excluded.)",
+      "possible_answers": [
+        {
+          "id": "a11",
+          "text": "No, the total area is below 200 sq.m. or falls under the exemptions.",
+          "next_step": "q7"
+        },
+        {
+          "id": "a12",
+          "text": "Yes, the total area exceeds 200 sq.m. and does not fall under the exemptions.",
+          "next_step": "end_rejection_c4"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "text": "Is the student a Greek citizen or a citizen of another European Union member state?",
+      "possible_answers": [
+        {
+          "id": "a13",
+          "text": "Yes",
+          "next_step": "q8"
+        },
+        {
+          "id": "a14",
+          "text": "No",
+          "next_step": "end_rejection_c7"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "text": "Has a tax declaration been submitted by the parent (or the beneficiary) for the year to which the allowance refers?",
+      "possible_answers": [
+        {
+          "id": "a15",
+          "text": "Yes",
+          "next_step": "q9"
+        },
+        {
+          "id": "a16",
+          "text": "No",
+          "next_step": "end_rejection_c9"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "text": "Does the student hold a valid academic ID (student card)?",
+      "possible_answers": [
+        {
+          "id": "a17",
+          "text": "Yes",
+          "next_step": "q10"
+        },
+        {
+          "id": "a18",
+          "text": "No",
+          "next_step": "end_rejection_c8"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "text": "What is your status in relation to the right to submit the application?",
+      "possible_answers": [
+        {
+          "id": "a19",
+          "text": "The beneficiary is the parent (on whom the student is dependent).",
+          "next_step": "q11"
+        },
+        {
+          "id": "a20",
+          "text": "The beneficiary is the student themself (e.g. orphan, over 25 years old, resident abroad, required to file a tax declaration and not a dependent member).",
+          "next_step": "q11"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "text": "Are the student’s parents residents abroad?",
+      "possible_answers": [
+        {
+          "id": "a21",
+          "text": "Yes",
+          "next_step": "q12",
+          "related_evidence": [
+            { "evidence_id": "ev1" }
+          ]
+        },
+        {
+          "id": "a22",
+          "text": "No",
+          "next_step": "q13"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "text": "Due to the parents’ status as residents abroad, are you aware that you must submit all income and property documentation (yours and your parents’) for both Greece and abroad, officially translated?",
+      "possible_answers": [
+        {
+          "id": "a23",
+          "text": "Yes, I am aware.",
+          "next_step": "q13",
+          "related_evidence": [
+            { "evidence_id": "ev1" }
+          ]
+        },
+        {
+          "id": "a24",
+          "text": "No, I was not aware.",
+          "next_step": "q13",
+          "related_evidence": [
+            { "evidence_id": "ev1" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "text": "Is it necessary to submit a Family Status Certificate (e.g. because it has not been automatically cross-checked or is requested by the administration)?",
+      "possible_answers": [
+        {
+          "id": "a25",
+          "text": "Yes, I must submit it.",
+          "next_step": "end_success",
+          "related_evidence": [
+            { "evidence_id": "ev2" }
+          ]
+        },
+        {
+          "id": "a26",
+          "text": "No, it is expected to be obtained automatically.",
+          "next_step": "end_success"
+        }
+      ]
+    },
+
+    {
+      "id": "end_rejection_c6",
+      "type": "end",
+      "text": "Your application is rejected because you do not meet criterion 6 (possession of TAXISnet credentials), which is a basic requirement for submitting the electronic application. Please obtain TAXISnet credentials before applying."
+    },
+    {
+      "id": "end_rejection_c5",
+      "type": "end",
+      "text": "Your application is rejected because you do not meet criterion 5 (successful completion of at least half of the courses in the previous academic year). This criterion is necessary for the granting of the allowance."
+    },
+    {
+      "id": "end_rejection_c2",
+      "type": "end",
+      "text": "Your application is rejected because you do not meet criterion 2 (income limits). Your family’s annual income exceeds the specified threshold (€30,000 plus the relevant increases)."
+    },
+    {
+      "id": "end_rejection_c3",
+      "type": "end",
+      "text": "Your application is rejected because you do not meet criterion 3 (residence in rented accommodation / ownership of residence). The student must reside in rented accommodation in another city and neither the student nor their parents may have full ownership or usufruct of the rented dwelling."
+    },
+    {
+      "id": "end_rejection_c4",
+      "type": "end",
+      "text": "Your application is rejected because you do not meet criterion 4 (property limits for residences). The total area of residences owned or under usufruct by the parents or the student exceeds 200 sq.m. (without falling under the legal exemptions)."
+    },
+    {
+      "id": "end_rejection_c7",
+      "type": "end",
+      "text": "Your application is rejected because you do not meet criterion 7 (citizenship). The student must be a Greek citizen or a citizen of a European Union member state."
+    },
+    {
+      "id": "end_rejection_c9",
+      "type": "end",
+      "text": "Your application is rejected because you do not meet criterion 9 (submission of a tax declaration). A tax declaration must have been submitted by the beneficiary (parent or student) for the year to which the application refers."
+    },
+    {
+      "id": "end_rejection_c8",
+      "type": "end",
+      "text": "Your application is rejected because you do not meet criterion 8 (possession of a valid academic ID). The student must hold a valid academic identity card."
+    },
+    {
+      "id": "end_success",
+      "type": "end",
+      "text": "Congratulations! Based on your answers, you meet the basic criteria for the granting of the housing allowance. Please pay attention to the following required documents (which you must submit if requested or if they are not obtained automatically):\n- Proof of income and property status, especially if the parents are residents abroad (ev1).\n- Family Status Certificate (ev2).\nSubmit your application through the dedicated electronic platform."
+    }
+  ]
+}
